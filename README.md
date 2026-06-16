@@ -1,8 +1,8 @@
 <div align="center">
 
-# XFacture
+# XFacture API
 
-**The developer-first e-invoicing API.**  
+**API made for French developers to become compliant.**  
 Generate fully compliant Factur-X invoices with a single REST call.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -27,6 +27,7 @@ The API is simple: send invoice data in JSON+PDF format. Get back a **Factur-X**
 
 ## Architecture
 
+![API flow](assets/API Flow.png)
 ![XFacture Architecture](assets/XFacture.png)
 
 > The platform is split into a **Next.js frontend** (Vercel), a **FastAPI backend** with an API Gateway layer, a dedicated **invoice engine**, and a **data layer** (PostgreSQL + Redis).
@@ -60,9 +61,9 @@ xfacture/
 - [x] EN 16931 Pydantic models with full business rule validation
 - [x] CII XML builder (UN/CEFACT D16B)
 - [x] Factur-X PDF/A-3 generation
-- [ ] Auth system (OAuth2 + JWT)
-- [ ] API key management
-- [ ] Developer dashboard
+- [x] Auth system (OAuth2 + JWT)
+- [x] API key management
+- [x] Developer dashboard
 - [ ] Usage analytics & billing
 - [ ] Webhook system
 - [ ] SDK — Python
@@ -77,7 +78,3 @@ xfacture/
 Contributions are welcome. Please open an issue before submitting a pull request for large changes.
 
 ---
-
-<div align="center">
-Built for developers who need EU e-invoicing compliance without the pain.
-</div>
