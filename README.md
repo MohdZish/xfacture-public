@@ -27,7 +27,7 @@ The API is simple: send invoice data in JSON+PDF format. Get back a **Factur-X**
 
 ## Architecture
 
-![API flow](assets/API Flow.png)
+![API Flow](assets/APIflow.png)
 ![XFacture Architecture](assets/XFacture.png)
 
 > The platform is split into a **Next.js frontend** (Vercel), a **FastAPI backend** with an API Gateway layer, a dedicated **invoice engine**, and a **data layer** (PostgreSQL + Redis).
